@@ -1,7 +1,6 @@
 name: Build Custom Image
 on:
   schedule:
-    # Build every day at 06:00 UTC
     - cron: '0 6 * * *'
   push:
     branches:
